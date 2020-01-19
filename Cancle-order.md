@@ -7,7 +7,7 @@
 | parameter name | Types | Is required | Defaults | Description |
 | --- | --- | --- | --- |--- |
 | symbol | String | Yes |-|Transaction pairs such as coin-usd-btc, coin-usd-eth, etc. |
-| orderId | long | Yes |-|Order ID |
+| orderId | String | Yes |-|Order ID |
 | accessKey | String | Yes |-| API access key |
 | nonce | long | Yes |-| Request timestamp, milliseconds |
 | signData | String | Yes |-| Signing information |

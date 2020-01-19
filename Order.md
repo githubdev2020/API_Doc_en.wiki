@@ -30,4 +30,4 @@ POST https://api.bitforex.com/api/v1/trade/placeOrder
 
 | Parameter Name | Type | Description |
 | --- | --- |--- |
-| orderId | long | Order ID |
+| orderId | String | Order ID |
