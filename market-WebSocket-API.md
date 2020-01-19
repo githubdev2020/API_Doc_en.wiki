@@ -72,7 +72,7 @@ wss://www.bitforex.com/mkapi/coinGroup1/ws
 
 | Parameter | Type | Is it required? | Defaults | description |
 | --- | --- | --- | --- |--- |
-| businessType | String | yes |-|Business type code  e.g. _coin-usdt-btc_  |
+| businessType | String | yes |-|Symbol code  e.g. _coin-usdt-btc_  |
 
 
 > Response (json)
@@ -113,7 +113,7 @@ Example:
 
 | Parameter | Type | Is it required? | Defaults | description |
 | --- | --- | --- | --- |--- |
-| businessType | String | yes |-|Business type code  e.g. _coin-usdt-btc_ （see Appendix 1 for details） |
+| businessType | String | yes |-|Symbol code  e.g. _coin-usdt-btc_  |
 | dType | int |yes|-|Depth type e.g. 0，1 |
 
 > Response (json)
@@ -160,10 +160,11 @@ asks for selling, bids for buying
 > Parameter 
 
 
-| 参数名 | 类型 | 是否必填 | 默认值 | 描述 |
+
+| Parameter | Type | Is it required? | Defaults | description |
 | --- | --- | --- | --- |--- |
-| businessType | String | 是 |-|业务合约类型代码 e.g. _coin-usdt-btc_ （详见附录1） |600
-| size | int |是|-| 第一次返回的数量 e.g. _20_ 最大 1000|
+| businessType | String | yes |-|Symbol code  e.g. _coin-usdt-btc_  |
+| size | int |yes|-| Number of first returns  e.g. _20_ Max. 1000|
 
 > Response (json)
 
@@ -210,11 +211,11 @@ Description: The latest size push data is returned for the first time and the la
 
 > Parameter 
 
-| 参数名 | 类型 | 是否必填 | 默认值 | 描述 |
+| Parameter | Type | Is it required? | Defaults | description |
 | --- | --- | --- | --- |--- |
-| businessType | String | 是 |-|业务合约类型代码 e.g. _coin-usdt-btc_ （详见附录1） |
-| size | int |是|-| 返回最新的数量 e.g. _20_ 最大1500  |
-| kType | String |是|-| 枚举定义如下表，参数如一分钟，参数值1min |
+| businessType | String | yes |-|Symbol code  e.g. _coin-usdt-btc_  |
+| size | int |是|-| Number of first returns e.g. _20_  MAX. 1500  |
+| kType | String |是|-| candlestick type |
 
 
 **kType**：
