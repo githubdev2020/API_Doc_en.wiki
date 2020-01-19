@@ -1,10 +1,11 @@
-# REST API
-## 一. API Description
+# Bitforex API
+## REST API
+### 一. API Description
 * [API Call Description](https://github.com/githubdev2020/API_Doc_en/wiki/API-Call-Description)
 * [parameter description](https://github.com/githubdev2020/API_Doc_en/wiki/parameter-description)
 * [Return value format description](https://github.com/githubdev2020/API_Doc_en/wiki/Return-value-format-description)
 * [Error code description](https://github.com/githubdev2020/API_Doc_en/wiki/Error-code-description)
-## 二. API for SPOT
+### 二. API for SPOT
 * [Symbol Information](https://github.com/githubdev2020/API_Doc_en/wiki/Symbol-Information)
 * [Ticker Information](https://github.com/githubdev2020/API_Doc_en/wiki/Ticker-Information)
 * [Depth information](https://github.com/githubdev2020/API_Doc_en/wiki/Depth-information)
@@ -20,5 +21,5 @@
 * [Order information](https://github.com/githubdev2020/API_Doc_en/wiki/Order-information)
 * [Muliti order information](https://github.com/githubdev2020/API_Doc_en/wiki/Muliti-order-information)
 * [Search Order Information](https://github.com/githubdev2020/API_Doc_en/wiki/Search-Order-Information)
-## 三. Websocket Market Data API
+## Websocket Market Data API
 * [Websocket Market Data API](https://github.com/githubdev2020/API_Doc_en/wiki/Websocket-Market-Data)
