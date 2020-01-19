@@ -214,8 +214,8 @@ Description: The latest size push data is returned for the first time and the la
 | Parameter | Type | Is it required? | Defaults | description |
 | --- | --- | --- | --- |--- |
 | businessType | String | yes |-|Symbol code  e.g. _coin-usdt-btc_  |
-| size | int |是|-| Number of first returns e.g. _20_  MAX. 1500  |
-| kType | String |是|-| candlestick type |
+| size | int |yes|-| Number of first returns e.g. _20_  MAX. 1500  |
+| kType | String |yes|-| candlestick type |
 
 
 **kType**：
