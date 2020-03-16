@@ -184,15 +184,15 @@ Example:
             		"price":<transaction price>,     
             		"amount",<volume (digital currency）>，     
             		"direction",<transaction direction>，    
-            		"time",<transaction time>，     
-            		"tid","<ID>"    
+            		"time",<transaction time>     
+  
     	       },   
     	       {    
             		"price":<transaction price>,     
             		"amount",<volume (digital currency）>，     
             		"direction",<transaction direction>，    
-            		"time",<transaction time>，     
-            		"tid","<ID>"      
+            		"time",<transaction time>   
+            		      
     	       },       
     	       ...      
     	]      
